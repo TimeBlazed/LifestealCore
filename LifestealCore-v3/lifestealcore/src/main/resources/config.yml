@@ -1,0 +1,26 @@
+lifesteal:
+  default-max-hearts: 15
+  absolute-max-hearts: 30
+  prestige-base-cost: 15
+  prestige-cost-multiplier: 10
+  pvp-heart-steal: true
+  kill-cooldown-seconds: 300
+  prestige-animation: true
+  # How long you're banned when you hit 0 hearts (24 = 1 day)
+  deathban-hours: 24
+  # Hearts you come back with after a deathban (0 = full max hearts)
+  revive-hearts: 0
+
+combatlog:
+  timer-seconds: 25
+  punish-on-logout: true
+  heart-penalty: true
+  items-drop-on-logout: true
+  block-commands: true
+  block-flight: true
+  subtitle-message: "<red><bold>COMBAT TAGGED: <yellow>{time}s"
+  # Stops combat-tagged players from walking, pearling or teleporting into spawn
+  block-spawn-entry: true
+  # The WorldGuard region name of your spawn (the name you used in /rg define)
+  spawn-region: "spawnzone"
+  spawn-blocked-message: "<red><bold>✖ <gray>You can't enter spawn while in combat!"
